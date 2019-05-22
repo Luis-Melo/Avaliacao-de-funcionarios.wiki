@@ -1,4 +1,4 @@
-# Como gestora de uma empresa,
+## Como gestora de uma empresa,
 
 ### (Avaliações)
 
@@ -114,7 +114,7 @@
 **visando** obter um panorama geral de todos os funcionários cadastrados no sistema, e seus respectivos desenvolvimentos em cada campo.
 
 
-# Como admin do sistema,
+## Como admin do sistema,
 
 **quero** cadastrar novos funcionários da empresa,
 
