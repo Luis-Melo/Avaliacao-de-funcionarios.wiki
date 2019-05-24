@@ -119,7 +119,6 @@ o quão produtivo ele é nessas situações.
 **visando** relatar a qualidade das resoluções propostas aos impasses apresentados, a qualidade do gerenciamento dos recursos cedidos pela empresa, além da capacidade de colaboração com os membros de outras equipe.
 
 ***
-#### (Individual - Geral)
 
 #### (Total - Por categoria)
 
@@ -199,17 +198,32 @@ o quão produtivo ele é nessas situações.
 
 **visando** obter uma visão comparativa entre eles quanto a quais possuem melhores habilidades intra-departamentais.
 
-*** 
-
-#### (Total - Por campo)
 
 ***
 
-#### (Total - Geral)
+**quero** avaliar a atuação em eventos externos de todos os funcionários,
 
-**quero** avaliar o desenvolvimento geral de todos os funcionários,
+**visando** relatar o histórico dos funcionários da empresa em eventos tais como conferências, e o impacto deixado por eles à imagem pública da mesma.
 
-**visando** feedback completo de seu desenvolvimento dentro da empresa, baseado nos recentes ocorridos, englobando todas as suas forças e fraquezas.
+***
+
+**quero** avaliar a adaptação tecnológica de todos os funcionários,
+
+**visando** gerar um panorama comparativo da adaptação e, baseado nisso, descobrir se serão necessárias mudanças drásticas nas tecnologias/treinamentos da empresa, ou mudanças a nível individual.
+
+***
+
+**quero** avaliar a aderência aos valores da empresa a nível total,
+
+**visando** identificar quais são os funcionários que ainda precisam ser melhor integrados.
+
+***
+
+#### (Total - Por campo)
+
+**quero** avaliar cada campo de todos os funcionários,
+
+**visando** relatar seus pontos fracos e fortes, relativos aos seus respectivos blocos de categoria.
 
 ***
 
