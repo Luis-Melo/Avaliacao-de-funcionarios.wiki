@@ -62,11 +62,21 @@
 
 ***
 
-### (Relatórios)	
+### (Avaliações)	
 
-**quero** gerar relatórios de desempenho dos funcionários individualmente,
+**quero** avaliar o desempenho dos funcionários individualmente,
 
-**visando** acompanhar as qualidades e prazos de suas entregas, bem como [BLABLA e BLA BLA].
+**visando** relatar as qualidades e prazos de suas entregas, bem como os custos gerados a empresa para o cumprimento dos projetos e o aprendizado (rendimento) que ele 
+
+apresenta nos cursos subsidiados pela companhia relativamente à aplicação em sua vida profissional.
+
+***
+
+**quero** avaliar o comportamento dos funcionários individualmente,
+
+**visando** submeter o quão pontual e assíduo o empregado é, a qualidade de sua comunicação com os clientes e meios externos à corporação relativamente aos serviços prestados, 
+
+a sua capacidade de convivência e relacionamento com os colegas e a equipe, assim como a resposta a situações e desafios imprevistos.
 
 ***
 
