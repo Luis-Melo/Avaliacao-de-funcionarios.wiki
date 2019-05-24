@@ -110,7 +110,13 @@ o quão produtivo ele é nessas situações.
 
 **quero** avaliar o comportamento dos funcionários individualmente,
 
-**visando** submeter o quão pontual e assíduo o empregado é, a qualidade de sua comunicação com os clientes e meios externos à corporação relativamente aos serviços prestados, a sua capacidade de convivência e relacionamento com os colegas e a equipe, assim como a resposta a situações e desafios imprevistos.
+**visando** relatar o quão pontual e assíduo o empregado é, a qualidade de sua comunicação com os colegas de equipe relativamente aos serviços prestados, a sua capacidade de convivência e relacionamento com os colegas e a equipe, assim como a resposta a situações e desafios imprevistos.
+
+***
+
+**quero** avaliar as habilidades dos funcionários individualmente,
+
+**visando** relatar a qualidade das resoluções propostas aos impasses apresentados, a qualidade do gerenciamento dos recursos cedidos pela empresa, além da capacidade de colaboração com os membros de outras equipe.
 
 ***
 #### (Individual - Geral)
