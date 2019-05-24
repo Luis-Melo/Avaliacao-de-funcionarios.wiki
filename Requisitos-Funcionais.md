@@ -14,9 +14,9 @@
 
 ***
 
-**quero** avaliar [CADA CATEGORA] dos funcionários individualmente,
+**quero** avaliar a eficiência dos funcionários individualmente,
 
-**visando** [CADA CATEGORIA].
+**visando** feedback adequado quanto à utilização de recursos versus produção de resultados.
 
 ***
 
