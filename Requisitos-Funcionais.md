@@ -63,7 +63,6 @@ o quão produtivo ele é nessas situações.
 
 **visando** julgar sua capacidade de relacionar conceitos para resolver problemas.
 
-
 ***
 
 **quero** avaliar a produtividade dos funcionários individualmente,
@@ -78,6 +77,29 @@ o quão produtivo ele é nessas situações.
 
 ***
 
+**quero** avaliar os funcionários individualmente quanto aos seus cumprimentos das normas,
+
+**visando** identificar irregularidades comportamentais para então corrigí-las.	
+
+***
+
+**quero** avaliar os funcionários individualmente quanto às suas atuação em eventos externos,
+ 
+**visando** feedback adequado quanto ao impacto do colaborador na imagem pública da empresa.
+
+***
+
+**quero** avaliar a adaptação tecnológica dos funcionários individualmente,
+
+**visando** identificar deficiências quanto ao uso das ferramentas da empresa.	
+
+***
+
+**quero** avaliar a aderência aos valores da empresa a nível individual,
+
+**visando** identificar se há necessidade de melhor integração.	
+
+***
 #### (Individual - Por campo)
 
 **quero** avaliar o desempenho dos funcionários individualmente,
