@@ -1,4 +1,4 @@
-José Luiz Borin Júnior - [NUSP]
+José Luiz Borin Júnior - 10723670
 
  
 Lucas Barbosa de Figueiredo - 10799150
