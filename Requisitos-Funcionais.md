@@ -120,6 +120,12 @@ o quão produtivo ele é nessas situações.
 
 ***
 
+**quero** avaliar a adaptação dos funcionários individualmente,
+
+**visando** relatar seu cumprimento para com as normas da empresa, sua presença em eventos externos, o quão bem tem se adaptado às tecnologias utilizadas e o quanto incorporou os valores da empresa.
+
+***
+
 #### (Total - Por categoria)
 
 **quero** avaliar a qualidade da entrega de todos os funcionários,
